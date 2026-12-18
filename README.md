@@ -1,27 +1,78 @@
-![Researcher || Travel Writer](https://media.licdn.com/dms/image/v2/D5616AQHVBT4jegfoMQ/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1724177808057?e=1749081600&v=beta&t=S8ftHh0OQ5fSTb4Yos4j600nLPM-vtJ9-AXvi3P0PXI)
+<h1 align="center">Hi 👋, I'm Alomgir Hossain</h1>
+<h3 align="center">Computational biologist · Molecular dynamics · Structure-based drug discovery</h3>
 
-### Hi there 👋, This is Alomgir Hossain
-#### Researcher || Travel Writer
+<p align="center">
+  <a href="https://alomgir-h.netlify.app/"><img src="https://img.shields.io/badge/Website-alomgir--h.netlify.app-0A66C2?style=flat&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://scholar.google.com/citations?user=6CEwi4cAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+  <a href="https://orcid.org/0000-0002-7966-7240"><img src="https://img.shields.io/badge/ORCID-0000--0002--7966--7240-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://www.researchgate.net/profile/Alomgir-Hossain-5"><img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
+  <a href="https://www.linkedin.com/in/alomgir-hossain-34839617a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.facebook.com/alomgirgeb06.ru.bd"><img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=flat&logo=facebook&logoColor=white" alt="Facebook"></a>
+</p>
 
+### 👨‍🔬 About me
 
-I am Alomgir Hossain, a graduate student pursuing a Master of Science in Genetic Engineering and Biotechnology at the University of Rajshahi, Bangladesh. I previously completed a Bachelor of Science in the same department. I am also a co-founder and trainer of the Computational Biosciences and Chemistry Research Organization, which provides computational biology, chemistry, and omics research training. My academic and research interests are centered on computational molecular and cell biology and medicinal chemistry, particularly exploring protein folding and molecular mechanisms underlying diseases.
+I'm a researcher from Rajshahi, Bangladesh, with an MSc and a BSc in Genetic Engineering and Biotechnology from the
+University of Rajshahi. I work as a Research Assistant and Lab Manager in Professor Joarder's DNA and Chromosome Research
+Lab, and as a Research Assistant at the Red Green Research Center. My work connects computational and experimental
+approaches to drug discovery and protein engineering.
 
-Skills: R Programming || Machine Learning || Basic Python || Computational Biologist || Bioinformatician
+- 📄 **15** peer-reviewed papers (six as first author)
+- 🎤 **9** presentations at national and international conferences
+- 🏆 **Best Young Researcher Award 2026**, Rajshahi University Higher Education and Research Forum (RUHERF)
+- 🔍 Peer reviewer for *Computers in Biology and Medicine*, *Scientific Reports*, *Computational Biology and Chemistry*,
+  *Molecular Diversity*, *In Silico Pharmacology*, *BMC Research Notes* and others
+- 🎓 Co-founder and trainer at the **Computational Biosciences and Chemistry Research Organization (CBC RO)**, which trains
+  students in computational biology, chemistry and omics research
 
-- 🔭 I’m currently working on my different research project. 
+### 🔬 Research interests
 
+Structural biology · Molecular biophysics · Protein engineering and folding · Computational chemistry ·
+Drug and peptide design · Protein–protein interactions · Genomics and proteomics · Vaccine design
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/Alomgir06)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/https://www.linkedin.com/in/alomgir-hossain-34839617a//)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/https://www.facebook.com/alomgirgeb06.ru.bd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/icloud.svg' alt='website' height='40'>](https://alomgirh.weebly.com/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/googlescholar.svg' alt='googlescholar' height='40'>](https://scholar.google.com/citations?user=x2ljsroAAAAJ&hl=en)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/researchgate.svg' alt='researchgate' height='40'>](https://www.researchgate.net/profile/Alomgir-Hossain-5)  
+### 🧬 Featured project: [MD Lab](https://mdlab-bd.vercel.app)
 
-<a href='https://archiveprogram.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/acbadge.gif' width='40' height='40'></a> <a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> <a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' width='40' height='40'></a> <a href='https://stars.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/starbadge.gif' width='35' height='35'></a> 
+A free molecular dynamics web server for students, which I founded. Upload a protein or protein–ligand complex and get a
+finished OpenMM or GROMACS simulation with 20+ publication-ready analysis plots (RMSD, RMSF, Rg, SASA, PCA, free energy
+landscapes, DCCM, DSSP and more). 25 ns free every month.
+👉 [mdlab-bd.vercel.app](https://mdlab-bd.vercel.app)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Alomgir06)](https://github.com/anuraghazra/github-readme-stats)
+### 📚 Selected first-author publications
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Alomgir06&show_icons=true)  
+- **Gene Expression Profiling to Unveil Novel Biomarkers for Early Diagnosis and Therapies for Breast Cancer**,
+  *Current Topics in Medicinal Chemistry* (2026). [DOI](https://doi.org/10.2174/0115680266428644251129111429)
+- **Uralenol, Glycyrol, and Abyssinone II as potent inhibitors of fibroblast growth factor receptor 2 from anti-cancer
+  plants: A deep learning and molecular dynamics approach**, *PLOS ONE* (2026). [DOI](https://doi.org/10.1371/journal.pone.0341498)
+- **Identification of Potential Inhibitors Targeting Non-Structural Proteins NS3 and NS5 of Dengue Virus Using Docking
+  and Deep Learning Approaches**, *Pharmaceuticals* (2025). [DOI](https://doi.org/10.3390/ph18040566)
+- **Characterization of Plant-Derived Natural Inhibitors of Dipeptidyl Peptidase-4 as Potential Antidiabetic Agents:
+  A Computational Study**, *Pharmaceutics* (2024). [DOI](https://doi.org/10.3390/pharmaceutics16040483)
+- **Identification of medicinal plant-based phytochemicals as a potential inhibitor for SARS-CoV-2 main protease (Mpro)
+  using molecular docking and deep learning methods**, *Computers in Biology and Medicine* (2023). [DOI](https://doi.org/10.1016/j.compbiomed.2023.106785)
 
-![Vaunt Badge](https://api.vaunt.dev/v1/github/entities/Alomgir06/contributions?format=svg&private=false)  
+The full list is on my [website](https://alomgir-h.netlify.app/publications).
 
-![GitHub metrics](https://metrics.lecoq.io/Alomgir06)  
+### 🛠️ Skills and tools
 
-![GitHub streak stats](https://streak-stats.demolab.com/?user=Alomgir06)  
+- **Molecular dynamics:** GROMACS, OpenMM, YASARA, Desmond
+- **Drug design:** molecular docking, structure-based drug and peptide design, QSAR, drug repurposing, DFT (Gaussian)
+- **Programming and statistics:** R, Python, Bash, machine learning and deep learning, GraphPad Prism, SPSS
+- **Wet lab:** DNA and RNA extraction, PCR and qRT-PCR, gel electrophoresis, Sanger sequencing, gene expression profiling
+- **Design:** Adobe Photoshop, Adobe Illustrator, BioRender, Canva
 
+### 📂 Repositories
+
+- [Gene-Expression-Analysis](https://github.com/Alomgir06/Gene-Expression-Analysis)
+- [Microarray-RMA-Normalization](https://github.com/Alomgir06/Microarray-RMA-Normalization)
+- [Protein-Structure-Analysis](https://github.com/Alomgir06/Protein-Structure-Analysis)
+- [PCA-Analysis](https://github.com/Alomgir06/PCA-Analysis)
+- [Venn-RF-Code](https://github.com/Alomgir06/Venn-RF-Code)
+
+### 📫 Contact
+
+[alamgir199817@gmail.com](mailto:alamgir199817@gmail.com) · [alomgir-h.netlify.app](https://alomgir-h.netlify.app/)
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Alomgir06&show_icons=true" alt="GitHub stats" height="160">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alomgir06&layout=compact" alt="Top languages" height="160">
+</p>
