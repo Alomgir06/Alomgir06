@@ -34,9 +34,9 @@ approaches to drug discovery and protein engineering.
 Structural biology · Molecular biophysics · Protein engineering and folding · Computational chemistry ·
 Drug and peptide design · Protein–protein interactions · Genomics and proteomics · Vaccine design
 
-### 🧬 Featured project: [MD Lab](https://mdlab-bd.vercel.app)
+### 🧬 Featured project: [MD Lab](https://www.mdlabbd.com)
 
-<a href="https://mdlab-bd.vercel.app"><img src="assets/mdlab-home.png" alt="MD Lab home page" width="100%"></a>
+<a href="https://www.mdlabbd.com"><img src="assets/mdlab-home.png" alt="MD Lab home page" width="100%"></a>
 
 A free molecular dynamics web server for students, which I founded. Upload a protein or protein–ligand complex and get a
 finished OpenMM or GROMACS simulation with 20+ publication-ready analysis plots (RMSD, RMSF, Rg, SASA, PCA, free energy
