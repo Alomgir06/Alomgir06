@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/profile-photo.png" alt="Alomgir Hossain" width="170">
+</p>
+
 <h1 align="center">Hi 👋, I'm Alomgir Hossain</h1>
 <h3 align="center">Computational biologist · Molecular dynamics · Structure-based drug discovery</h3>
 
