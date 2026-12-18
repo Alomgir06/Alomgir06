@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-photo.png" alt="Alomgir Hossain" width="230">
+  <img src="assets/profile-photo.png" alt="Alomgir Hossain" width="240">
 </p>
 
 <h1 align="center">Hi 👋, I'm Alomgir Hossain</h1>
