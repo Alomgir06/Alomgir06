@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-photo.png" alt="Alomgir Hossain" width="170">
+  <img src="assets/profile-photo.png" alt="Alomgir Hossain" width="230">
 </p>
 
 <h1 align="center">Hi 👋, I'm Alomgir Hossain</h1>
@@ -44,7 +44,6 @@ landscapes, DCCM, DSSP and more). 25 ns free every month.
 
 🚧 **Currently building:** MD Lab's GPU simulation backend, so that students can run molecular dynamics from a browser
 with nothing to install.
-👉 **Try it:** [mdlab-bd.vercel.app](https://mdlab-bd.vercel.app)
 
 ### 📚 Selected first-author publications
 
@@ -89,19 +88,10 @@ The full list is on my [website](https://alomgir-h.netlify.app/publications).
 
 ### 🧰 Skills
 
-- **Molecular dynamics:** GROMACS, OpenMM, YASARA, Desmond
-- **Drug design:** molecular docking, structure-based drug and peptide design, QSAR, drug repurposing, DFT (Gaussian)
-- **Programming and statistics:** R, Python, Bash, machine learning and deep learning, GraphPad Prism, SPSS
+- **Drug design:** molecular docking, structure-based drug and peptide design, QSAR, drug repurposing, DFT calculations
+- **Data analysis:** machine learning and deep learning, SPSS, XLSTAT
 - **Wet lab:** DNA and RNA extraction, PCR and qRT-PCR, gel electrophoresis, Sanger sequencing, gene expression profiling
-- **Design:** Adobe Photoshop, Adobe Illustrator, BioRender, Canva
-
-### 📂 Repositories
-
-- [Gene-Expression-Analysis](https://github.com/Alomgir06/Gene-Expression-Analysis)
-- [Microarray-RMA-Normalization](https://github.com/Alomgir06/Microarray-RMA-Normalization)
-- [Protein-Structure-Analysis](https://github.com/Alomgir06/Protein-Structure-Analysis)
-- [PCA-Analysis](https://github.com/Alomgir06/PCA-Analysis)
-- [Venn-RF-Code](https://github.com/Alomgir06/Venn-RF-Code)
+- **Design:** Adobe Photoshop, Adobe Illustrator, Canva
 
 ### 📊 GitHub activity
 
@@ -120,4 +110,4 @@ The full list is on my [website](https://alomgir-h.netlify.app/publications).
 
 ### 📫 Contact
 
-[alamgir199817@gmail.com](mailto:alamgir199817@gmail.com) · [alomgir-h.netlify.app](https://alomgir-h.netlify.app/)
+[alamgir199817@gmail.com](mailto:alamgir199817@gmail.com)
