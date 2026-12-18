@@ -32,10 +32,15 @@ Drug and peptide design · Protein–protein interactions · Genomics and proteo
 
 ### 🧬 Featured project: [MD Lab](https://mdlab-bd.vercel.app)
 
+<a href="https://mdlab-bd.vercel.app"><img src="assets/mdlab-home.png" alt="MD Lab home page" width="100%"></a>
+
 A free molecular dynamics web server for students, which I founded. Upload a protein or protein–ligand complex and get a
 finished OpenMM or GROMACS simulation with 20+ publication-ready analysis plots (RMSD, RMSF, Rg, SASA, PCA, free energy
 landscapes, DCCM, DSSP and more). 25 ns free every month.
-👉 [mdlab-bd.vercel.app](https://mdlab-bd.vercel.app)
+
+🚧 **Currently building:** MD Lab's GPU simulation backend, so that students can run molecular dynamics from a browser
+with nothing to install.
+👉 **Try it:** [mdlab-bd.vercel.app](https://mdlab-bd.vercel.app)
 
 ### 📚 Selected first-author publications
 
@@ -52,7 +57,33 @@ landscapes, DCCM, DSSP and more). 25 ns free every month.
 
 The full list is on my [website](https://alomgir-h.netlify.app/publications).
 
-### 🛠️ Skills and tools
+### 🛠️ Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/GROMACS-1F4E79?style=for-the-badge" alt="GROMACS">
+  <img src="https://img.shields.io/badge/OpenMM-2E7D32?style=for-the-badge" alt="OpenMM">
+  <img src="https://img.shields.io/badge/YASARA-6A1B9A?style=for-the-badge" alt="YASARA">
+  <img src="https://img.shields.io/badge/Desmond-00838F?style=for-the-badge" alt="Desmond">
+  <img src="https://img.shields.io/badge/PyMOL-C62828?style=for-the-badge" alt="PyMOL">
+  <img src="https://img.shields.io/badge/Gaussian-455A64?style=for-the-badge" alt="Gaussian">
+  <img src="https://img.shields.io/badge/RDKit-EF6C00?style=for-the-badge" alt="RDKit">
+  <img src="https://img.shields.io/badge/MDTraj-5D4037?style=for-the-badge" alt="MDTraj">
+  <img src="https://img.shields.io/badge/AlphaFold-1565C0?style=for-the-badge" alt="AlphaFold">
+  <img src="https://img.shields.io/badge/GraphPad_Prism-0277BD?style=for-the-badge" alt="GraphPad Prism">
+  <img src="https://img.shields.io/badge/BioRender-00897B?style=for-the-badge" alt="BioRender">
+</p>
+
+### 🧰 Skills
 
 - **Molecular dynamics:** GROMACS, OpenMM, YASARA, Desmond
 - **Drug design:** molecular docking, structure-based drug and peptide design, QSAR, drug repurposing, DFT (Gaussian)
@@ -68,11 +99,21 @@ The full list is on my [website](https://alomgir-h.netlify.app/publications).
 - [PCA-Analysis](https://github.com/Alomgir06/PCA-Analysis)
 - [Venn-RF-Code](https://github.com/Alomgir06/Venn-RF-Code)
 
+### 📊 GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Alomgir06&show_icons=true&count_private=true&hide_border=true" alt="GitHub stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alomgir06&layout=compact&hide_border=true" alt="Top languages" height="165">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Alomgir06&hide_border=true" alt="GitHub streak">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alomgir06/Alomgir06/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Alomgir06/Alomgir06/output/github-snake.svg" alt="Contribution graph animation">
+</picture>
+
 ### 📫 Contact
 
 [alamgir199817@gmail.com](mailto:alamgir199817@gmail.com) · [alomgir-h.netlify.app](https://alomgir-h.netlify.app/)
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Alomgir06&show_icons=true" alt="GitHub stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alomgir06&layout=compact" alt="Top languages" height="160">
-</p>
